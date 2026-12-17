@@ -34,15 +34,20 @@ public class QuanLySach {
         for (Sach s : ds) s.xuat();
     }
 
+        public double tongThanhTien() {
+        double t = 0;
+        for (Sach s : ds) t += s.tinhThanhTien();
+        return t;
+    }
     public double tongThanhTienSGK() {
         double t = 0;
-        for (Sach s : ds) if (s instanceof SachGiaoKhoa) t += s.thanhTien();
+        for (Sach s : ds) if (s instanceof SachGiaoKhoa) t += s.tinhThanhTien();
         return t;
     }
 
     public double tongThanhTienSTK() {
         double t = 0;
-        for (Sach s : ds) if (s instanceof SachThamKhao) t += s.thanhTien();
+        for (Sach s : ds) if (s instanceof SachThamKhao) t += s.tinhThanhTien();
         return t;
     }
 

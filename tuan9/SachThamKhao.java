@@ -22,14 +22,14 @@ public class SachThamKhao extends Sach {
     }
 
     @Override
-    public double thanhTien() {
+    public double tinhThanhTien() {
         return soLuong * donGia + thue;
     }
 
     @Override
     public void xuat() {
         super.xuat();
-        System.out.printf(" | Thue: %,.0f | Thanh tien: %,.0f%n", thue, thanhTien());
+        System.out.printf(" | Thue: %,.0f | Thanh tien: %,.0f%n", thue, tinhThanhTien());
     }
 
     public double getThue() { return thue; }

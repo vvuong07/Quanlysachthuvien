@@ -28,14 +28,14 @@ public class SachGiaoKhoa extends Sach {
     }
 
     @Override
-    public double thanhTien() {
+    public double tinhThanhTien() {
         return moi ? soLuong * donGia : soLuong * donGia * 0.5;
     }
 
     @Override
     public void xuat() {
         super.xuat();
-        System.out.printf(" | Tinh trang: %s | Thanh tien: %,.0f%n", moi ? "Moi" : "Cu", thanhTien());
+        System.out.printf(" | Tinh trang: %s | Thanh tien: %,.0f%n", moi ? "Moi" : "Cu", tinhThanhTien());
     }
 
     public boolean isMoi() { return moi; }

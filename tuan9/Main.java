@@ -14,6 +14,7 @@ public class Main {
             System.out.println("3. Tong thanh tien tung loai");
             System.out.println("4. Trung binh cong don gia sach tham khao");
             System.out.println("5. Xuat sach giao khoa cua nha xuat ban X");
+            System.out.println("6. Tong tien tat ca sach");
             System.out.println("0. Thoat");
             System.out.print("Chon: ");
             try {
@@ -33,6 +34,7 @@ public class Main {
                     System.out.print("Nhap nha xuat ban X: ");
                     ql.xuatSGKTheoNXB(sc.nextLine().trim());
                 }
+                case 6 -> System.out.printf("Tong tien tat ca sach: %,.0f%n", ql.tongThanhTien());
                 case 0 -> System.out.println("Tam biet!");
                 default -> System.out.println("Lua chon khong hop le!");
             }

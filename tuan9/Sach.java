@@ -4,7 +4,7 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.Scanner;
 
-public class Sach {
+public abstract class Sach implements IThanhtien  {
     protected static final DateTimeFormatter FMT = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
     protected String maSach;
@@ -55,10 +55,6 @@ public class Sach {
             }
             System.out.println("Gia tri khong hop le, nhap lai!");
         }
-    }
-
-    public double thanhTien() {
-        return soLuong * donGia;
     }
 
     public void xuat() {
